@@ -10,7 +10,7 @@ from sqlalchemy.sql import func
 from app.db import Base
 
 
-class JobStatus(str, enum.Enum):
+class JobStatus(enum.StrEnum):
     queued = "queued"
     running = "running"
     succeeded = "succeeded"
